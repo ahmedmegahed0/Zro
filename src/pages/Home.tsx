@@ -19,6 +19,7 @@ import { getAllProducts } from '@/api/productsApi';
 import { useAuthStore } from '@/store/authStore';
 import { useToast } from '@/hooks/useToast';
 import { Category } from '@/types/category';
+import heroImage from '@/assets/hero_ps_controller.png';
 
 // ─── Schemas ──────────────────────────────────────────────────
 const catSchema = z.object({ name: z.string().min(1, 'Name is required') });
@@ -173,7 +174,7 @@ export default function Home() {
         display: 'flex', 
         alignItems: 'center', 
         overflow: 'hidden',
-        backgroundImage: 'url(/src/assets/hero_ps_controller.png)',
+        backgroundImage: `url(${heroImage})`,
         backgroundSize: 'cover',
         backgroundPosition: 'center',
         backgroundAttachment: 'fixed'
