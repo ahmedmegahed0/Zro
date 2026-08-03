@@ -168,17 +168,10 @@ export default function Home() {
       )}
 
       {/* ─── HERO ─────────────────────────────────────── */}
-      <section style={{ 
-        position: 'relative', 
-        minHeight: '100vh', 
-        display: 'flex', 
-        alignItems: 'center', 
-        overflow: 'hidden',
-        backgroundImage: `url(${heroImage})`,
-        backgroundSize: 'cover',
-        backgroundPosition: 'center',
-        backgroundAttachment: 'fixed'
-      }}>
+      <section 
+        className="relative min-h-screen flex items-center overflow-hidden bg-cover bg-center md:bg-fixed"
+        style={{ backgroundImage: `url(${heroImage})` }}
+      >
         {/* Dark overlay for readability and cinematic feel */}
         <div className="absolute inset-0 bg-black/60 backdrop-blur-[4px] z-0" />
         
